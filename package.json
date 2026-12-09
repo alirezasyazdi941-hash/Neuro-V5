@@ -1,0 +1,9 @@
+{
+  "name": "yazdi-ycca-neuromem-agent",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "author": "Alireza Yazdi",
+  "description": "Local-first modular cognitive agent (YCCA routing + NeuroMem memory) with in-house gradient-trained calibrator and retrieval projection. Zero runtime dependencies.",
+  "scripts": {"test": "node --test *.test.js", "serve": "python3 -m http.server 8080"}
+}
